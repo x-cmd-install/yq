@@ -1,4 +1,240 @@
-- repo: parabola
+- repo: aerynos
+  srcname: yq
+  visiblename: yq
+  version: 4.54.3
+  origversion: null
+  status: newest
+  summary: yq is a lightweight command-line YAML processor
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: yq
+  binname: yq-zshcomp
+  visiblename: yq-zshcomp
+  version: 4.54.3
+  origversion: 4.54.3-r1
+  status: newest
+  summary: Command-line YAML processor (zsh completions)
+  licenses:
+    - MIT
+- repo: chocolatey
+  binname: yq
+  visiblename: yq
+  version: 4.54.3
+  origversion: null
+  status: newest
+  summary: yq is a portable command-line YAML processor
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.33.3
+  origversion: 4.33.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.33.2
+  origversion: 4.33.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.33.1
+  origversion: 4.33.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.32.2
+  origversion: 4.32.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.32.1
+  origversion: 4.32.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.31.2
+  origversion: 4.31.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.31.1
+  origversion: 4.31.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.8
+  origversion: 4.30.8-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.7
+  origversion: 4.30.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.6
+  origversion: 4.30.6-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.5
+  origversion: 4.30.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.3
+  origversion: 4.30.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.2
+  origversion: 4.30.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.30.1
+  origversion: 4.30.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.29.2
+  origversion: 4.29.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.29.1
+  origversion: 4.29.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.28.2
+  origversion: 4.28.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.28.1
+  origversion: 4.28.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.27.3
+  origversion: 4.27.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.27.2
+  origversion: 4.27.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.26.1
+  origversion: 4.26.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.25.3
+  origversion: 4.25.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: go-yq
+  binname: go-yq
+  visiblename: go-yq
+  version: 4.54.1
+  origversion: 4.54.1-1
+  status: outdated
+  summary: Portable command-line YAML processor
+  licenses:
+    - MIT
+- repo: manjaro_unstable
   subrepo: extra
   srcname: go-yq
   binname: go-yq
@@ -13,6 +249,51 @@
   subrepo: terminal
   binname: yq
   visiblename: yq
+  version: 4.40.2
+  origversion: 4.40.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.48.2
+  origversion: 4.48.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.48.1
+  origversion: 4.48.1-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.47.2
+  origversion: 4.47.2-2~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.35.2
+  origversion: 4.35.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
   version: 4.47.1
   origversion: 4.47.1-2~ops2deb
   status: legacy
@@ -22,8 +303,8 @@
   subrepo: terminal
   binname: yq
   visiblename: yq
-  version: 4.46.1
-  origversion: 4.46.1-2~ops2deb
+  version: 4.35.1
+  origversion: 4.35.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -31,13 +312,449 @@
   subrepo: terminal
   binname: yq
   visiblename: yq
-  version: 4.45.4
-  origversion: 4.45.4-2~ops2deb
+  version: 4.34.2
+  origversion: 4.34.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
+  visiblename: yq
+  version: 4.34.1
+  origversion: 4.34.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: chimera
+  subrepo: user
+  srcname: yq
+  binname: yq-man
+  visiblename: yq-man
+  version: 4.54.3
+  origversion: 4.54.3-r1
+  status: newest
+  summary: Command-line YAML processor (manual pages)
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: yq
+  binname: yq
+  visiblename: yq
+  version: 4.33.3
+  origversion: 4.33.3-r5
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: yq
+  binname: yq-bash-completion
+  visiblename: yq-bash-completion
+  version: 4.33.3
+  origversion: 4.33.3-r5
+  status: outdated
+  summary: Bash completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: yq
+  binname: yq-fish-completion
+  visiblename: yq-fish-completion
+  version: 4.33.3
+  origversion: 4.33.3-r5
+  status: outdated
+  summary: Fish completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: yq
+  binname: yq-zsh-completion
+  visiblename: yq-zsh-completion
+  version: 4.33.3
+  origversion: 4.33.3-r5
+  status: outdated
+  summary: Zsh completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: yq
+  binname: yq
+  visiblename: yq
+  version: 4.35.2
+  origversion: 4.35.2-r4
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: yq
+  binname: yq-bash-completion
+  visiblename: yq-bash-completion
+  version: 4.35.2
+  origversion: 4.35.2-r4
+  status: outdated
+  summary: Bash completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: yq
+  binname: yq-fish-completion
+  visiblename: yq-fish-completion
+  version: 4.35.2
+  origversion: 4.35.2-r4
+  status: outdated
+  summary: Fish completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: yq
+  binname: yq-zsh-completion
+  visiblename: yq-zsh-completion
+  version: 4.35.2
+  origversion: 4.35.2-r4
+  status: outdated
+  summary: Zsh completions for yq
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.44.1
+  origversion: 4.44.1-r2
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.44.1
+  origversion: 4.44.1-r2
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.44.1
+  origversion: 4.44.1-r2
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.44.1
+  origversion: 4.44.1-r2
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.44.5
+  origversion: 4.44.5-r5
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.44.5
+  origversion: 4.44.5-r5
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.44.5
+  origversion: 4.44.5-r5
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.44.5
+  origversion: 4.44.5-r5
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - tmhoang@linux.ibm.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.47.2
+  origversion: 4.47.2-r3
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.47.2
+  origversion: 4.47.2-r3
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.47.2
+  origversion: 4.47.2-r3
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.47.2
+  origversion: 4.47.2-r3
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.49.2
+  origversion: 4.49.2-r6
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.49.2
+  origversion: 4.49.2-r6
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.49.2
+  origversion: 4.49.2-r6
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.49.2
+  origversion: 4.49.2-r6
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.53.3
+  origversion: 4.53.3-r2
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.53.3
+  origversion: 4.53.3-r2
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.53.3
+  origversion: 4.53.3-r2
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.53.3
+  origversion: 4.53.3-r2
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go
+  visiblename: yq-go
+  version: 4.54.1
+  origversion: 4.54.1-r1
+  status: outdated
+  summary: Portable command-line YAML processor written in Go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-bash-completion
+  visiblename: yq-go-bash-completion
+  version: 4.54.1
+  origversion: 4.54.1-r1
+  status: outdated
+  summary: Bash completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-fish-completion
+  visiblename: yq-go-fish-completion
+  version: 4.54.1
+  origversion: 4.54.1-r1
+  status: outdated
+  summary: Fish completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: yq-go
+  binname: yq-go-zsh-completion
+  visiblename: yq-go-zsh-completion
+  version: 4.54.1
+  origversion: 4.54.1-r1
+  status: outdated
+  summary: Zsh completions for yq-go
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
   srcname: yq
   visiblename: yq
   version: 4.35.2
@@ -48,509 +765,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: aerynos
-  srcname: yq
-  visiblename: yq
-  version: 4.54.3
-  origversion: null
-  status: newest
-  summary: yq is a lightweight command-line YAML processor
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: yq
-  binname: yq-zsh-completion
-  visiblename: yq-zsh-completion
-  version: 4.30.4
-  origversion: 4.30.4-r4
-  status: outdated
-  summary: Zsh completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: yq
-  binname: yq
-  visiblename: yq
-  version: 4.30.4
-  origversion: 4.30.4-r4
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: yq
-  binname: yq-fish-completion
-  visiblename: yq-fish-completion
-  version: 4.30.4
-  origversion: 4.30.4-r4
-  status: outdated
-  summary: Fish completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: yq
-  binname: yq-bash-completion
-  visiblename: yq-bash-completion
-  version: 4.30.4
-  origversion: 4.30.4-r4
-  status: outdated
-  summary: Bash completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: yq
-  binname: yq
-  visiblename: yq
-  version: 4.33.3
-  origversion: 4.33.3-r5
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: yq
-  binname: yq-bash-completion
-  visiblename: yq-bash-completion
-  version: 4.33.3
-  origversion: 4.33.3-r5
-  status: outdated
-  summary: Bash completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: yq
-  binname: yq-fish-completion
-  visiblename: yq-fish-completion
-  version: 4.33.3
-  origversion: 4.33.3-r5
-  status: outdated
-  summary: Fish completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: yq
-  binname: yq-zsh-completion
-  visiblename: yq-zsh-completion
-  version: 4.33.3
-  origversion: 4.33.3-r5
-  status: outdated
-  summary: Zsh completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: yq
-  binname: yq
-  visiblename: yq
-  version: 4.35.2
-  origversion: 4.35.2-r4
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: yq
-  binname: yq-bash-completion
-  visiblename: yq-bash-completion
-  version: 4.35.2
-  origversion: 4.35.2-r4
-  status: outdated
-  summary: Bash completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: yq
-  binname: yq-fish-completion
-  visiblename: yq-fish-completion
-  version: 4.35.2
-  origversion: 4.35.2-r4
-  status: outdated
-  summary: Fish completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: yq
-  binname: yq-zsh-completion
-  visiblename: yq-zsh-completion
-  version: 4.35.2
-  origversion: 4.35.2-r4
-  status: outdated
-  summary: Zsh completions for yq
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.44.1
-  origversion: 4.44.1-r2
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.44.1
-  origversion: 4.44.1-r2
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.44.1
-  origversion: 4.44.1-r2
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.44.1
-  origversion: 4.44.1-r2
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.44.5
-  origversion: 4.44.5-r5
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.44.5
-  origversion: 4.44.5-r5
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.44.5
-  origversion: 4.44.5-r5
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.44.5
-  origversion: 4.44.5-r5
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - tmhoang@linux.ibm.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.47.2
-  origversion: 4.47.2-r3
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.47.2
-  origversion: 4.47.2-r3
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.47.2
-  origversion: 4.47.2-r3
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.47.2
-  origversion: 4.47.2-r3
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.49.2
-  origversion: 4.49.2-r6
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.49.2
-  origversion: 4.49.2-r6
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.49.2
-  origversion: 4.49.2-r6
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.49.2
-  origversion: 4.49.2-r6
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.53.3
-  origversion: 4.53.3-r2
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.53.3
-  origversion: 4.53.3-r2
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.53.3
-  origversion: 4.53.3-r2
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.53.3
-  origversion: 4.53.3-r2
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go
-  visiblename: yq-go
-  version: 4.54.1
-  origversion: 4.54.1-r1
-  status: outdated
-  summary: Portable command-line YAML processor written in Go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-bash-completion
-  visiblename: yq-go-bash-completion
-  version: 4.54.1
-  origversion: 4.54.1-r1
-  status: outdated
-  summary: Bash completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-fish-completion
-  visiblename: yq-go-fish-completion
-  version: 4.54.1
-  origversion: 4.54.1-r1
-  status: outdated
-  summary: Fish completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: yq-go
-  binname: yq-go-zsh-completion
-  visiblename: yq-go-zsh-completion
-  version: 4.54.1
-  origversion: 4.54.1-r1
-  status: outdated
-  summary: Zsh completions for yq-go
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: debian_14
-  subrepo: forky/main
-  srcname: yq-go
-  binnames:
-    - yq-go
-  visiblename: yq-go
-  version: 4.54.1
-  origversion: 4.54.1+ds-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - chrism@debian.org
-  categories:
-    - utils
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/utils/yq
-  binname: yq
-  visiblename: yq
-  version: 4.45.1
-  origversion: 4.45.1-r1
-  status: outdated
-  maintainers:
-    - cnsztl@immortalwrt.org
-  categories:
-    - utils
 - repo: alt_p11
   srcname: yq-go
   binnames:
@@ -673,35 +887,6 @@
   summary: Command-line YAML processor (fish completions)
   licenses:
     - MIT
-- repo: chimera
-  subrepo: user
-  srcname: yq
-  binname: yq-man
-  visiblename: yq-man
-  version: 4.54.3
-  origversion: 4.54.3-r1
-  status: newest
-  summary: Command-line YAML processor (manual pages)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: yq
-  binname: yq-zshcomp
-  visiblename: yq-zshcomp
-  version: 4.54.3
-  origversion: 4.54.3-r1
-  status: newest
-  summary: Command-line YAML processor (zsh completions)
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: yq
-  visiblename: yq
-  version: 4.54.3
-  origversion: null
-  status: newest
-  summary: yq is a portable command-line YAML processor
 - repo: debian_13_backports
   subrepo: trixie-backports/main
   srcname: yq-go
@@ -716,6 +901,20 @@
     - chrism@debian.org
   categories:
     - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: yq-go
+  binnames:
+    - yq-go
+  visiblename: yq-go
+  version: 4.54.1
+  origversion: 4.54.1+ds-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - chrism@debian.org
+  categories:
+    - utils
 - repo: debian_unstable
   subrepo: sid/main
   srcname: yq-go
@@ -774,22 +973,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: yq
-  binnames:
-    - yq
-    - yq-debuginfo
-    - yq-debugsource
-  visiblename: yq
-  version: 4.43.1
-  origversion: 4.43.1-2.fc39
-  status: outdated
-  summary: Yq is a portable command-line YAML, JSON, XML, CSV, TOML  and properties processor
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: yq
@@ -838,22 +1021,15 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: yq
-  binnames:
-    - yq
-    - yq-debuginfo
-    - yq-debugsource
+- repo: wakemeops
+  subrepo: terminal
+  binname: yq
   visiblename: yq
-  version: 4.43.1
-  origversion: 4.43.1-5.fc42
+  version: 4.49.1
+  origversion: 4.49.1-2~ops2deb
   status: legacy
-  summary: Yq is a portable command-line YAML, JSON, XML, CSV, TOML  and properties processor
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+  maintainers:
+    - ops2deb@upciti.com
 - repo: fedora_42
   subrepo: updates
   srcname: yq
@@ -868,6 +1044,22 @@
   summary: Yq is a portable command-line YAML, JSON, XML, CSV, TOML  and properties processor
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: yq
+  binnames:
+    - yq
+    - yq-debuginfo
+    - yq-debugsource
+  visiblename: yq
+  version: 4.43.1
+  origversion: 4.43.1-5.fc42
+  status: legacy
+  summary: Yq is a portable command-line YAML, JSON, XML, CSV, TOML  and properties processor
+  licenses:
+    - MIT
   categories:
     - Unspecified
 - repo: fedora_43
@@ -966,13 +1158,24 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0
   categories:
     - Unspecified
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: go-yq
+  binname: go-yq
+  visiblename: go-yq
+  version: 4.54.1
+  origversion: 4.54.1-1
+  status: outdated
+  summary: Portable command-line YAML processor
+  licenses:
+    - MIT
 - repo: freebsd
   srcname: textproc/go-yq
   binname: go-yq
   visiblename: textproc/go-yq
-  version: 4.53.3
-  origversion: 4.53.3_6
-  status: outdated
+  version: 4.54.3
+  origversion: null
+  status: newest
   summary: Portable commandline YAML,JSON,TOML,INI,XML,CSV,HCL processor
   maintainers:
     - timp87@gmail.com
@@ -1046,19 +1249,6 @@
     - Unicode-DFS-2016
   categories:
     - app-misc
-- repo: nix_unstable
-  srcname: yq-go
-  visiblename: yq-go
-  version: 4.54.1
-  origversion: null
-  status: outdated
-  summary: Portable command-line YAML processor
-  maintainers:
-    - lewo@abesis.fr
-    - prc.zhao@outlook.com
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
 - repo: gentoo
   srcname: app-misc/yq-go
   visiblename: app-misc/yq-go
@@ -1266,39 +1456,6 @@
     - MIT
   categories:
     - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: go-yq
-  binname: go-yq
-  visiblename: go-yq
-  version: 4.54.1
-  origversion: 4.54.1-1
-  status: outdated
-  summary: Portable command-line YAML processor
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: go-yq
-  binname: go-yq
-  visiblename: go-yq
-  version: 4.54.1
-  origversion: 4.54.1-1
-  status: outdated
-  summary: Portable command-line YAML processor
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: go-yq
-  binname: go-yq
-  visiblename: go-yq
-  version: 4.54.1
-  origversion: 4.54.1-1
-  status: outdated
-  summary: Portable command-line YAML processor
-  licenses:
-    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-yq
   binname: mingw-w64-clang-x86_64-yq
@@ -1392,6 +1549,19 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: yq-go
+  visiblename: yq-go
+  version: 4.54.1
+  origversion: null
+  status: outdated
+  summary: Portable command-line YAML processor
+  maintainers:
+    - lewo@abesis.fr
+    - prc.zhao@outlook.com
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: yq
@@ -1404,8 +1574,8 @@
     - MIT
   categories:
     - Unspecified
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
   srcname: yq
   visiblename: yq
   version: 4.35.2
@@ -1435,6 +1605,29 @@
     - MIT
   categories:
     - Unspecified
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/utils/yq
+  binname: yq
+  visiblename: yq
+  version: 4.45.1
+  origversion: 4.45.1-r1
+  status: outdated
+  maintainers:
+    - cnsztl@immortalwrt.org
+  categories:
+    - utils
+- repo: parabola
+  subrepo: extra
+  srcname: go-yq
+  binname: go-yq
+  visiblename: go-yq
+  version: 4.54.1
+  origversion: 4.54.1-1
+  status: outdated
+  summary: Portable command-line YAML processor
+  licenses:
+    - MIT
 - repo: raspbian_testing
   subrepo: main
   srcname: yq-go
@@ -1704,8 +1897,8 @@
   subrepo: terminal
   binname: yq
   visiblename: yq
-  version: 4.49.1
-  origversion: 4.49.1-2~ops2deb
+  version: 4.46.1
+  origversion: 4.46.1-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1713,26 +1906,8 @@
   subrepo: terminal
   binname: yq
   visiblename: yq
-  version: 4.48.2
-  origversion: 4.48.2-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.48.1
-  origversion: 4.48.1-2~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.47.2
-  origversion: 4.47.2-2~ops2deb
+  version: 4.45.4
+  origversion: 4.45.4-2~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1859,249 +2034,6 @@
   visiblename: yq
   version: 4.40.3
   origversion: 4.40.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.40.2
-  origversion: 4.40.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.35.2
-  origversion: 4.35.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.35.1
-  origversion: 4.35.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.34.2
-  origversion: 4.34.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.34.1
-  origversion: 4.34.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.33.3
-  origversion: 4.33.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.33.2
-  origversion: 4.33.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.33.1
-  origversion: 4.33.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.32.2
-  origversion: 4.32.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.32.1
-  origversion: 4.32.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.31.2
-  origversion: 4.31.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.31.1
-  origversion: 4.31.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.8
-  origversion: 4.30.8-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.7
-  origversion: 4.30.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.6
-  origversion: 4.30.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.5
-  origversion: 4.30.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.3
-  origversion: 4.30.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.2
-  origversion: 4.30.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.30.1
-  origversion: 4.30.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.29.2
-  origversion: 4.29.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.29.1
-  origversion: 4.29.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.28.2
-  origversion: 4.28.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.28.1
-  origversion: 4.28.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.27.3
-  origversion: 4.27.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.27.2
-  origversion: 4.27.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.26.1
-  origversion: 4.26.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: yq
-  visiblename: yq
-  version: 4.25.3
-  origversion: 4.25.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
