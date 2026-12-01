@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,400 · **Forks**: 1,516 · **Open issues**: 1,641 · **Contributors**: 168
+- **Stars**: 16,411 · **Forks**: 1,518 · **Open issues**: 1,641 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 600 · **Open PRs**: 96 · **Closed issues**: 1384 · **Open issues**: 257 · **Commits**: 2384
+- **Releases**: 172 · **Merged PRs**: 600 · **Open PRs**: 95 · **Closed issues**: 1384 · **Open issues**: 257 · **Commits**: 2384
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 16 | 35 | 3 | 12 | 19 |
-| last60d | 2026-10-01 | 2 | 37 | 53 | 4 | 20 | 45 |
-| 90d | 2026-09-01 | 3 | 60 | 63 | 6 | 24 | 75 |
-| last180d | 2026-06-03 | 6 | 114 | 85 | 19 | 32 | 128 |
-| 360d | 2025-12-05 | 12 | 204 | 95 | 59 | 57 | 295 |
-| last720d | 2024-12-10 | 23 | 275 | 96 | 140 | 115 | 529 |
+| 30d | 2026-11-01 | 2 | 15 | 34 | 3 | 12 | 19 |
+| last60d | 2026-10-02 | 2 | 37 | 52 | 4 | 20 | 45 |
+| 90d | 2026-09-02 | 3 | 59 | 61 | 6 | 22 | 75 |
+| last180d | 2026-06-04 | 6 | 112 | 83 | 19 | 32 | 128 |
+| 360d | 2025-12-06 | 12 | 204 | 94 | 59 | 57 | 295 |
+| last720d | 2024-12-11 | 23 | 275 | 95 | 139 | 115 | 529 |
 
 ## Release assets
 
@@ -129,6 +129,22 @@ Lowest-scoring checks:
 | [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
 | [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **174** distros on [repology.org](https://repology.org/project/yq). **22** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.54.1` | ⚠️ outdated |
+| Debian 14 | `4.54.1` | ⚠️ outdated |
+| Arch | `4.54.1` | ⚠️ outdated |
+| Homebrew | `4.54.3` | ✅ latest |
+| Fedora rawhide | `4.53.3` | ⚠️ outdated |
+| Nix unstable | `4.54.1` | ⚠️ outdated |
+| Void | `4.54.1` | ⚠️ outdated |
+| Alpine edge | `4.54.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.53.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -138,4 +154,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:00:35Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:41:33Z._
