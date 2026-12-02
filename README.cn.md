@@ -48,7 +48,7 @@ x install yq
 
 ## 流行度
 
-- **Star**: 16,411 · **Fork**: 1,518 · **开放 issue**: 1,641 · **贡献者**: 168
+- **Star**: 16,425 · **Fork**: 1,522 · **开放 issue**: 1,641 · **贡献者**: 168
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install yq
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 15 | 34 | 3 | 12 | 19 |
-| last60d | 2026-10-02 | 2 | 37 | 52 | 4 | 20 | 45 |
-| 90d | 2026-09-02 | 3 | 59 | 61 | 6 | 22 | 75 |
-| last180d | 2026-06-04 | 6 | 112 | 83 | 19 | 32 | 128 |
-| 360d | 2025-12-06 | 12 | 204 | 94 | 59 | 57 | 295 |
-| last720d | 2024-12-11 | 23 | 275 | 95 | 139 | 115 | 529 |
+| 30d | 2026-11-02 | 2 | 15 | 34 | 3 | 12 | 19 |
+| last60d | 2026-10-03 | 2 | 37 | 52 | 4 | 20 | 45 |
+| 90d | 2026-09-03 | 3 | 58 | 61 | 6 | 22 | 75 |
+| last180d | 2026-06-05 | 6 | 112 | 83 | 19 | 32 | 128 |
+| 360d | 2025-12-07 | 12 | 203 | 94 | 59 | 56 | 295 |
+| last720d | 2024-12-12 | 23 | 273 | 95 | 139 | 113 | 529 |
 
 ## Release 资产
 
@@ -129,22 +129,6 @@ x install yq
 | [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
 | [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/yq) 上共有 **174** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**76** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.54.1` | ⚠️ outdated |
-| Debian 14 | `4.54.1` | ⚠️ outdated |
-| Arch | `4.54.1` | ⚠️ outdated |
-| Homebrew | `4.54.3` | ✅ latest |
-| Fedora rawhide | `4.53.3` | ⚠️ outdated |
-| Nix unstable | `4.54.1` | ⚠️ outdated |
-| Void | `4.54.1` | ⚠️ outdated |
-| Alpine edge | `4.54.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.53.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -154,4 +138,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:41:34Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:27:26Z._
