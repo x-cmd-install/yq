@@ -24,16 +24,6 @@ x install yq
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **7.4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 3/12 approved changesets -- score normalized to 2
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/mikefarah/yq>
@@ -48,22 +38,22 @@ x install yq
 
 ## 流行度
 
-- **Star**: 16,464 · **Fork**: 1,685 · **开放 issue**: 1,641 · **贡献者**: 168
+- **Star**: 16,492 · **Fork**: 1,823 · **开放 issue**: 1,641 · **贡献者**: 168
 
 ## 累计统计
 
-- **发布数**: 172 · **已合并 PR**: 600 · **开放 PR**: 96 · **已关闭 issue**: 1384 · **开放 issue**: 257 · **提交数**: 2384
+- **发布数**: 172 · **已合并 PR**: 600 · **开放 PR**: 100 · **已关闭 issue**: 1384 · **开放 issue**: 257 · **提交数**: 2384
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 9 | 32 | 1 | 10 | 0 |
-| last60d | 2026-10-07 | 2 | 37 | 53 | 4 | 20 | 0 |
-| 90d | 2026-09-07 | 3 | 57 | 62 | 6 | 22 | 0 |
-| last180d | 2026-06-09 | 5 | 111 | 83 | 18 | 32 | 0 |
-| 360d | 2025-12-11 | 12 | 199 | 95 | 57 | 55 | 0 |
-| last720d | 2024-12-16 | 23 | 272 | 96 | 139 | 112 | 528 |
+| 30d | 2026-11-08 | 1 | 9 | 34 | 0 | 10 | 8 |
+| last60d | 2026-10-09 | 2 | 32 | 56 | 4 | 19 | 41 |
+| 90d | 2026-09-09 | 3 | 57 | 65 | 6 | 22 | 75 |
+| last180d | 2026-06-11 | 5 | 104 | 87 | 18 | 32 | 127 |
+| 360d | 2025-12-13 | 12 | 199 | 99 | 57 | 55 | 280 |
+| last720d | 2024-12-18 | 23 | 272 | 100 | 138 | 112 | 528 |
 
 ## Release 资产
 
@@ -138,4 +128,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:50:29Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:08:26Z._
