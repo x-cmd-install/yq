@@ -38,7 +38,7 @@ Total: **43,999** lines of code across **351** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,492 · **Forks**: 1,823 · **Open issues**: 1,641 · **Contributors**: 168
+- **Stars**: 16,502 · **Forks**: 1,775 · **Open issues**: 1,641 · **Contributors**: 168
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **43,999** lines of code across **351** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 9 | 34 | 0 | 10 | 8 |
-| last60d | 2026-10-09 | 2 | 32 | 56 | 4 | 19 | 41 |
-| 90d | 2026-09-09 | 3 | 57 | 65 | 6 | 22 | 75 |
-| last180d | 2026-06-11 | 5 | 104 | 87 | 18 | 32 | 127 |
-| 360d | 2025-12-13 | 12 | 199 | 99 | 57 | 55 | 280 |
-| last720d | 2024-12-18 | 23 | 272 | 100 | 138 | 112 | 528 |
+| 30d | 2026-11-09 | 1 | 8 | 33 | 0 | 10 | 8 |
+| last60d | 2026-10-10 | 2 | 32 | 56 | 4 | 19 | 41 |
+| 90d | 2026-09-10 | 3 | 56 | 65 | 5 | 22 | 75 |
+| last180d | 2026-06-12 | 5 | 103 | 87 | 18 | 32 | 127 |
+| 360d | 2025-12-14 | 12 | 199 | 99 | 57 | 55 | 280 |
+| last720d | 2024-12-19 | 23 | 271 | 100 | 138 | 112 | 528 |
 
 ## Release assets
 
@@ -128,4 +128,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:08:25Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:34:45Z._
