@@ -24,6 +24,16 @@ Total: **43,999** lines of code across **351** files in the top 5 languages.
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 3/12 approved changesets -- score normalized to 2
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+
 ## Source
 
 - **Upstream**: <https://github.com/mikefarah/yq>
@@ -38,7 +48,7 @@ Total: **43,999** lines of code across **351** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,510 · **Forks**: 1,867 · **Open issues**: 1,641 · **Contributors**: 168
+- **Stars**: 16,503 · **Forks**: 1,811 · **Open issues**: 1,641 · **Contributors**: 168
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **43,999** lines of code across **351** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 8 | 35 | 0 | 9 | 8 |
-| last60d | 2026-10-12 | 2 | 32 | 58 | 4 | 18 | 41 |
-| 90d | 2026-09-12 | 3 | 56 | 67 | 4 | 22 | 75 |
-| last180d | 2026-06-14 | 5 | 102 | 90 | 17 | 31 | 127 |
-| 360d | 2025-12-16 | 11 | 199 | 102 | 57 | 54 | 280 |
-| last720d | 2024-12-21 | 23 | 271 | 103 | 137 | 112 | 528 |
+| 30d | 2026-11-12 | 0 | 1 | 34 | 0 | 8 | 8 |
+| last60d | 2026-10-13 | 2 | 32 | 56 | 4 | 18 | 41 |
+| 90d | 2026-09-13 | 3 | 56 | 67 | 4 | 22 | 75 |
+| last180d | 2026-06-15 | 5 | 102 | 89 | 17 | 31 | 127 |
+| 360d | 2025-12-17 | 11 | 198 | 102 | 56 | 54 | 280 |
+| last720d | 2024-12-22 | 23 | 271 | 103 | 137 | 112 | 528 |
 
 ## Release assets
 
@@ -128,4 +138,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:34:46Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:41Z._

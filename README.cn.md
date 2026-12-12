@@ -24,6 +24,16 @@ x install yq
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (2/10) — Found 3/12 approved changesets -- score normalized to 2
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/mikefarah/yq>
@@ -38,7 +48,7 @@ x install yq
 
 ## 流行度
 
-- **Star**: 16,510 · **Fork**: 1,867 · **开放 issue**: 1,641 · **贡献者**: 168
+- **Star**: 16,503 · **Fork**: 1,811 · **开放 issue**: 1,641 · **贡献者**: 168
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install yq
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 8 | 35 | 0 | 9 | 8 |
-| last60d | 2026-10-12 | 2 | 32 | 58 | 4 | 18 | 41 |
-| 90d | 2026-09-12 | 3 | 56 | 67 | 4 | 22 | 75 |
-| last180d | 2026-06-14 | 5 | 102 | 90 | 17 | 31 | 127 |
-| 360d | 2025-12-16 | 11 | 199 | 102 | 57 | 54 | 280 |
-| last720d | 2024-12-21 | 23 | 271 | 103 | 137 | 112 | 528 |
+| 30d | 2026-11-12 | 0 | 1 | 34 | 0 | 8 | 8 |
+| last60d | 2026-10-13 | 2 | 32 | 56 | 4 | 18 | 41 |
+| 90d | 2026-09-13 | 3 | 56 | 67 | 4 | 22 | 75 |
+| last180d | 2026-06-15 | 5 | 102 | 89 | 17 | 31 | 127 |
+| 360d | 2025-12-17 | 11 | 198 | 102 | 56 | 54 | 280 |
+| last720d | 2024-12-22 | 23 | 271 | 103 | 137 | 112 | 528 |
 
 ## Release 资产
 
@@ -128,4 +138,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:34:46Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:47:42Z._
