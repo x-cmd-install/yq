@@ -14,11 +14,11 @@ x install yq
 
 ## 代码洞察
 
-合计: **43,999** 行代码（覆盖前 5 种语言、共 **351** 个文件）。
+合计: **44,117** 行代码（覆盖前 5 种语言、共 **352** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 40,814 | 1,396 | 4,823 | 278 |
+| Go | 40,932 | 1,396 | 4,833 | 279 |
 | Sh | 2,814 | 299 | 698 | 40 |
 | Yaml | 169 | 11 | 9 | 30 |
 | Makefile | 90 | 9 | 25 | 1 |
@@ -26,13 +26,13 @@ x install yq
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.4 / 10**
+总评分: **8.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 3/12 approved changesets -- score normalized to 2
+- **Code-Review** (1/10) — Found 1/9 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -42,92 +42,92 @@ x install yq
 
 ## 发布
 
-- **最新版本**: `v4.54.3` (2026-11-09)
-- **最近提交**: 2026-11-25
+- **最新版本**: `v4.55.1` (2026-12-13)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 59 个
 
 ## 流行度
 
-- **Star**: 16,503 · **Fork**: 1,811 · **开放 issue**: 1,641 · **贡献者**: 168
+- **Star**: 16,506 · **Fork**: 1,735 · **开放 issue**: 1,641 · **贡献者**: 169
 
 ## 累计统计
 
-- **发布数**: 172 · **已合并 PR**: 600 · **开放 PR**: 103 · **已关闭 issue**: 1384 · **开放 issue**: 257 · **提交数**: 2384
+- **发布数**: 173 · **已合并 PR**: 616 · **开放 PR**: 88 · **已关闭 issue**: 1386 · **开放 issue**: 255 · **提交数**: 2402
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 34 | 0 | 8 | 8 |
-| last60d | 2026-10-13 | 2 | 32 | 56 | 4 | 18 | 41 |
-| 90d | 2026-09-13 | 3 | 56 | 67 | 4 | 22 | 75 |
-| last180d | 2026-06-15 | 5 | 102 | 89 | 17 | 31 | 127 |
-| 360d | 2025-12-17 | 11 | 198 | 102 | 56 | 54 | 280 |
-| last720d | 2024-12-22 | 23 | 271 | 103 | 137 | 112 | 528 |
+| 30d | 2026-11-13 | 1 | 16 | 20 | 0 | 8 | 26 |
+| last60d | 2026-10-14 | 3 | 47 | 38 | 5 | 17 | 56 |
+| 90d | 2026-09-14 | 4 | 71 | 52 | 5 | 21 | 88 |
+| last180d | 2026-06-16 | 6 | 118 | 74 | 18 | 30 | 140 |
+| 360d | 2025-12-18 | 12 | 213 | 87 | 57 | 53 | 278 |
+| last720d | 2024-12-23 | 24 | 287 | 88 | 138 | 111 | 546 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums](https://github.com/mikefarah/yq/releases/download/v4.54.3/checksums) | 108.1 KiB | `other` |
-| [checksums-bsd](https://github.com/mikefarah/yq/releases/download/v4.54.3/checksums-bsd) | 158.6 KiB | `other` |
-| [checksums-bsd.bundle](https://github.com/mikefarah/yq/releases/download/v4.54.3/checksums-bsd.bundle) | 9.7 KiB | `other` |
-| [checksums.bundle](https://github.com/mikefarah/yq/releases/download/v4.54.3/checksums.bundle) | 9.7 KiB | `other` |
-| [checksums_hashes_order](https://github.com/mikefarah/yq/releases/download/v4.54.3/checksums_hashes_order) | 252 B | `other` |
-| [extract-checksum.sh](https://github.com/mikefarah/yq/releases/download/v4.54.3/extract-checksum.sh) | 1.8 KiB | `other` |
-| [yq_darwin_amd64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_amd64) | 15.0 MiB | `native/darwin/x64` |
-| [yq_darwin_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_amd64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [yq_darwin_arm64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_arm64) | 14.0 MiB | `native/darwin/arm64` |
-| [yq_darwin_arm64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
-| [yq_freebsd_386](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_386) | 14.3 MiB | `other` |
-| [yq_freebsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_386.tar.gz) | 5.8 MiB | `native/unknown` |
-| [yq_freebsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_amd64) | 14.7 MiB | `other` |
-| [yq_freebsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [yq_freebsd_arm](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_arm) | 14.6 MiB | `other` |
-| [yq_freebsd_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_freebsd_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
-| [yq_linux_386](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_386) | 14.5 MiB | `other` |
-| [yq_linux_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_386.tar.gz) | 5.9 MiB | `native/unknown` |
-| [yq_linux_amd64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64) | 14.8 MiB | `native/linux/x64` |
-| [yq_linux_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [yq_linux_arm](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm) | 14.6 MiB | `native/linux/arm` |
-| [yq_linux_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
-| [yq_linux_arm64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm64) | 13.7 MiB | `native/linux/arm64` |
-| [yq_linux_arm64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
-| [yq_linux_loong64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_loong64) | 14.6 MiB | `other` |
-| [yq_linux_loong64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_loong64.tar.gz) | 5.7 MiB | `native/unknown` |
-| [yq_linux_mips](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips) | 16.3 MiB | `other` |
-| [yq_linux_mips.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips.tar.gz) | 5.6 MiB | `native/unknown` |
-| [yq_linux_mips64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips64) | 16.4 MiB | `other` |
-| [yq_linux_mips64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips64.tar.gz) | 5.4 MiB | `native/unknown` |
-| [yq_linux_mips64le](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips64le) | 16.4 MiB | `other` |
-| [yq_linux_mips64le.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mips64le.tar.gz) | 5.3 MiB | `native/unknown` |
-| [yq_linux_mipsle](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mipsle) | 16.3 MiB | `other` |
-| [yq_linux_mipsle.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_mipsle.tar.gz) | 5.5 MiB | `native/unknown` |
-| [yq_linux_ppc64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_ppc64) | 14.4 MiB | `other` |
-| [yq_linux_ppc64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_ppc64.tar.gz) | 5.5 MiB | `native/unknown` |
-| [yq_linux_ppc64le](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_ppc64le) | 14.4 MiB | `other` |
-| [yq_linux_ppc64le.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_ppc64le.tar.gz) | 5.5 MiB | `native/unknown` |
-| [yq_linux_riscv64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_riscv64) | 13.0 MiB | `native/linux/riscv64` |
-| [yq_linux_riscv64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_riscv64.tar.gz) | 5.7 MiB | `native/linux/riscv64` |
-| [yq_linux_s390x](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_s390x) | 15.3 MiB | `other` |
-| [yq_linux_s390x.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_s390x.tar.gz) | 5.9 MiB | `native/unknown` |
-| [yq_man_page_only.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_man_page_only.tar.gz) | 49.6 KiB | `native/unknown` |
-| [yq_netbsd_386](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_386) | 14.3 MiB | `other` |
-| [yq_netbsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_386.tar.gz) | 5.8 MiB | `native/unknown` |
-| [yq_netbsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_amd64) | 14.7 MiB | `other` |
-| [yq_netbsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [yq_netbsd_arm](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_arm) | 14.5 MiB | `other` |
-| [yq_netbsd_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_netbsd_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
-| [yq_openbsd_386](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_openbsd_386) | 14.3 MiB | `other` |
-| [yq_openbsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_openbsd_386.tar.gz) | 5.8 MiB | `native/unknown` |
-| [yq_openbsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_openbsd_amd64) | 14.7 MiB | `other` |
-| [yq_openbsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_openbsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [yq_windows_386.exe](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_386.exe) | 14.9 MiB | `native/win/x64` |
-| [yq_windows_386.zip](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_386.zip) | 6.1 MiB | `native/win/x64` |
-| [yq_windows_amd64.exe](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe) | 15.2 MiB | `native/win/x64` |
-| [yq_windows_amd64.zip](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.zip) | 6.1 MiB | `native/win/x64` |
-| [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
-| [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
+| [checksums](https://github.com/mikefarah/yq/releases/download/v4.55.1/checksums) | 109.8 KiB | `other` |
+| [checksums-bsd](https://github.com/mikefarah/yq/releases/download/v4.55.1/checksums-bsd) | 163.6 KiB | `other` |
+| [checksums-bsd.bundle](https://github.com/mikefarah/yq/releases/download/v4.55.1/checksums-bsd.bundle) | 9.6 KiB | `other` |
+| [checksums.bundle](https://github.com/mikefarah/yq/releases/download/v4.55.1/checksums.bundle) | 9.6 KiB | `other` |
+| [checksums_hashes_order](https://github.com/mikefarah/yq/releases/download/v4.55.1/checksums_hashes_order) | 259 B | `other` |
+| [extract-checksum.sh](https://github.com/mikefarah/yq/releases/download/v4.55.1/extract-checksum.sh) | 1.8 KiB | `other` |
+| [yq_darwin_amd64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_amd64) | 15.0 MiB | `native/darwin/x64` |
+| [yq_darwin_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_amd64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [yq_darwin_arm64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_arm64) | 14.0 MiB | `native/darwin/arm64` |
+| [yq_darwin_arm64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
+| [yq_freebsd_386](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_386) | 14.3 MiB | `other` |
+| [yq_freebsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_386.tar.gz) | 5.9 MiB | `native/unknown` |
+| [yq_freebsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_amd64) | 14.7 MiB | `other` |
+| [yq_freebsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [yq_freebsd_arm](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_arm) | 14.6 MiB | `other` |
+| [yq_freebsd_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_freebsd_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
+| [yq_linux_386](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_386) | 14.5 MiB | `other` |
+| [yq_linux_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_386.tar.gz) | 5.9 MiB | `native/unknown` |
+| [yq_linux_amd64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64) | 14.8 MiB | `native/linux/x64` |
+| [yq_linux_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [yq_linux_arm](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm) | 14.6 MiB | `native/linux/arm` |
+| [yq_linux_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
+| [yq_linux_arm64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64) | 13.7 MiB | `native/linux/arm64` |
+| [yq_linux_arm64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
+| [yq_linux_loong64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_loong64) | 14.6 MiB | `other` |
+| [yq_linux_loong64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_loong64.tar.gz) | 5.7 MiB | `native/unknown` |
+| [yq_linux_mips](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips) | 16.4 MiB | `other` |
+| [yq_linux_mips.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips.tar.gz) | 5.6 MiB | `native/unknown` |
+| [yq_linux_mips64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips64) | 16.4 MiB | `other` |
+| [yq_linux_mips64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips64.tar.gz) | 5.4 MiB | `native/unknown` |
+| [yq_linux_mips64le](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips64le) | 16.4 MiB | `other` |
+| [yq_linux_mips64le.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mips64le.tar.gz) | 5.3 MiB | `native/unknown` |
+| [yq_linux_mipsle](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mipsle) | 16.4 MiB | `other` |
+| [yq_linux_mipsle.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_mipsle.tar.gz) | 5.5 MiB | `native/unknown` |
+| [yq_linux_ppc64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_ppc64) | 14.5 MiB | `other` |
+| [yq_linux_ppc64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_ppc64.tar.gz) | 5.5 MiB | `native/unknown` |
+| [yq_linux_ppc64le](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_ppc64le) | 14.4 MiB | `other` |
+| [yq_linux_ppc64le.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_ppc64le.tar.gz) | 5.5 MiB | `native/unknown` |
+| [yq_linux_riscv64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_riscv64) | 13.1 MiB | `native/linux/riscv64` |
+| [yq_linux_riscv64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_riscv64.tar.gz) | 5.7 MiB | `native/linux/riscv64` |
+| [yq_linux_s390x](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_s390x) | 15.3 MiB | `other` |
+| [yq_linux_s390x.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_s390x.tar.gz) | 5.9 MiB | `native/unknown` |
+| [yq_man_page_only.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_man_page_only.tar.gz) | 49.7 KiB | `native/unknown` |
+| [yq_netbsd_386](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_386) | 14.3 MiB | `other` |
+| [yq_netbsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_386.tar.gz) | 5.8 MiB | `native/unknown` |
+| [yq_netbsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_amd64) | 14.7 MiB | `other` |
+| [yq_netbsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [yq_netbsd_arm](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_arm) | 14.5 MiB | `other` |
+| [yq_netbsd_arm.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_netbsd_arm.tar.gz) | 5.8 MiB | `native/linux/arm` |
+| [yq_openbsd_386](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_openbsd_386) | 14.3 MiB | `other` |
+| [yq_openbsd_386.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_openbsd_386.tar.gz) | 5.9 MiB | `native/unknown` |
+| [yq_openbsd_amd64](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_openbsd_amd64) | 14.7 MiB | `other` |
+| [yq_openbsd_amd64.tar.gz](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_openbsd_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
+| [yq_windows_386.exe](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_386.exe) | 14.9 MiB | `native/win/x64` |
+| [yq_windows_386.zip](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_386.zip) | 6.1 MiB | `native/win/x64` |
+| [yq_windows_amd64.exe](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe) | 15.3 MiB | `native/win/x64` |
+| [yq_windows_amd64.zip](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.zip) | 6.1 MiB | `native/win/x64` |
+| [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
+| [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -138,4 +138,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:47:42Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:37:46Z._
