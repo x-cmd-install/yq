@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,506 · **Forks**: 1,735 · **Open issues**: 1,641 · **Contributors**: 169
+- **Stars**: 16,521 · **Forks**: 1,906 · **Open issues**: 1,641 · **Contributors**: 169
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 16 | 20 | 0 | 8 | 26 |
-| last60d | 2026-10-14 | 3 | 47 | 38 | 5 | 17 | 56 |
-| 90d | 2026-09-14 | 4 | 71 | 52 | 5 | 21 | 88 |
-| last180d | 2026-06-16 | 6 | 118 | 74 | 18 | 30 | 140 |
-| 360d | 2025-12-18 | 12 | 213 | 87 | 57 | 53 | 278 |
-| last720d | 2024-12-23 | 24 | 287 | 88 | 138 | 111 | 546 |
+| 30d | 2026-11-14 | 1 | 16 | 20 | 0 | 8 | 26 |
+| last60d | 2026-10-15 | 3 | 40 | 36 | 5 | 17 | 56 |
+| 90d | 2026-09-15 | 4 | 70 | 50 | 5 | 21 | 88 |
+| last180d | 2026-06-17 | 6 | 118 | 74 | 18 | 30 | 140 |
+| 360d | 2025-12-19 | 12 | 212 | 87 | 57 | 52 | 278 |
+| last720d | 2024-12-24 | 24 | 287 | 88 | 138 | 111 | 546 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:37:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:49:13Z._
