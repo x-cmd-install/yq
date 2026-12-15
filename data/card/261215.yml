@@ -1,0 +1,163 @@
+about:
+  description: "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor"
+  license: MIT
+  homepage: https://mikefarah.gitbook.io/yq/
+  head: c445872
+  archived: false
+  latestVersion: "v4.55.1"
+  latestRelease: "v4.55.1"
+  latestPrerelease: "v4.40.1"
+  collectedAt: 2026-12-15T21:15:04Z
+timeline:
+  created: 2015-09-26
+  lastCommit: 2026-12-13
+  lastVersion: 2026-12-13
+  lastRelease: 2026-12-13
+  lastPrerelease: 2023-11-07
+popularity:
+  star: 16466
+  watcher: 77
+  fork: 1815
+  release: 173
+  contributor: 169
+  pullRequest: 889
+  issue: 1641
+language:
+  Go: 1292426
+  Shell: 116231
+  Makefile: 3262
+  Dockerfile: 1169
+totalBytes: 1413088
+recent:
+  last30d:
+    since: 2026-11-15
+    release: 1
+    mergedPR: 16
+    openPR: 19
+    closedIssue: 0
+    openIssue: 6
+    commit: 26
+  last60d:
+    since: 2026-10-16
+    release: 3
+    mergedPR: 40
+    openPR: 35
+    closedIssue: 5
+    openIssue: 16
+    commit: 56
+  last90d:
+    since: 2026-09-16
+    release: 4
+    mergedPR: 70
+    openPR: 49
+    closedIssue: 5
+    openIssue: 21
+    commit: 88
+  last180d:
+    since: 2026-06-18
+    release: 6
+    mergedPR: 114
+    openPR: 73
+    closedIssue: 18
+    openIssue: 29
+    commit: 140
+  last360d:
+    since: 2025-12-20
+    release: 12
+    mergedPR: 207
+    openPR: 86
+    closedIssue: 57
+    openIssue: 52
+    commit: 278
+  last720d:
+    since: 2024-12-25
+    release: 24
+    mergedPR: 287
+    openPR: 87
+    closedIssue: 138
+    openIssue: 111
+    commit: 546
+total:
+  release: 173
+  mergedPR: 616
+  openPR: 87
+  closedIssue: 1386
+  openIssue: 255
+  commit: 2402
+---
+path: /home/runner/.x-repo/github.com/mikefarah/yq
+collectedAt: 2026-12-15T21:15:06Z
+loc:
+  Go:
+    code: 40932
+    comments: 1396
+    blanks: 4833
+    files: 279
+  Sh:
+    code: 2814
+    comments: 299
+    blanks: 698
+    files: 40
+  Yaml:
+    code: 169
+    comments: 11
+    blanks: 9
+    files: 30
+  Makefile:
+    code: 90
+    comments: 9
+    blanks: 25
+    files: 1
+  Toml:
+    code: 33
+    comments: 1
+    blanks: 12
+    files: 2
+  Hcl:
+    code: 25
+    comments: 10
+    blanks: 8
+    files: 3
+  Dockerfile:
+    code: 19
+    comments: 5
+    blanks: 13
+    files: 2
+  Ini:
+    code: 15
+    comments: 2
+    blanks: 5
+    files: 2
+  Xml:
+    code: 10
+    comments: 3
+    blanks: 0
+    files: 3
+  Lua:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Json:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 8607
+    blanks: 1985
+    files: 165
+  Text:
+    code: 0
+    comments: 602
+    blanks: 136
+    files: 3
+total:
+  code: 48925
+  comments: 11075
+  blanks: 7770
+  files: 532
+---
+
+---
