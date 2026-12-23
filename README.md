@@ -14,12 +14,12 @@ x install yq
 
 ## Code insight
 
-Total: **45,563** lines of code across **353** files in the top 5 languages.
+Total: **47,859** lines of code across **357** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 42,337 | 1,429 | 4,925 | 280 |
-| Sh | 2,855 | 299 | 709 | 40 |
+| Go | 44,612 | 1,508 | 5,083 | 284 |
+| Sh | 2,876 | 299 | 713 | 40 |
 | Yaml | 169 | 11 | 9 | 30 |
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
@@ -30,7 +30,7 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/16 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.55.1` (2026-12-13)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 16,506 · **Forks**: 1,009 · **Open issues**: 1,642 · **Contributors**: 169
+- **Stars**: 16,516 · **Forks**: 1,020 · **Open issues**: 1,642 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 626 · **Open PRs**: 90 · **Closed issues**: 1386 · **Open issues**: 256 · **Commits**: 2412
+- **Releases**: 173 · **Merged PRs**: 631 · **Open PRs**: 89 · **Closed issues**: 1386 · **Open issues**: 256 · **Commits**: 2417
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 25 | 13 | 0 | 3 | 28 |
-| last60d | 2026-10-23 | 3 | 45 | 31 | 4 | 14 | 54 |
-| 90d | 2026-09-23 | 4 | 74 | 50 | 5 | 22 | 86 |
-| last180d | 2026-06-25 | 6 | 119 | 75 | 18 | 30 | 142 |
-| 360d | 2025-12-27 | 12 | 216 | 89 | 56 | 52 | 284 |
-| last720d | 2025-01-01 | 24 | 297 | 90 | 138 | 112 | 556 |
+| 30d | 2026-11-23 | 1 | 30 | 12 | 0 | 3 | 33 |
+| last60d | 2026-10-24 | 3 | 50 | 29 | 4 | 14 | 59 |
+| 90d | 2026-09-24 | 4 | 75 | 49 | 5 | 22 | 91 |
+| last180d | 2026-06-26 | 6 | 124 | 73 | 18 | 30 | 147 |
+| 360d | 2025-12-28 | 12 | 221 | 88 | 56 | 52 | 289 |
+| last720d | 2025-01-02 | 24 | 301 | 89 | 138 | 112 | 561 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:18Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:40Z._
