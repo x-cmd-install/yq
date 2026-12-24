@@ -14,12 +14,12 @@ x install yq
 
 ## 代码洞察
 
-合计: **47,859** 行代码（覆盖前 5 种语言、共 **357** 个文件）。
+合计: **50,898** 行代码（覆盖前 5 种语言、共 **364** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 44,612 | 1,508 | 5,083 | 284 |
-| Sh | 2,876 | 299 | 713 | 40 |
+| Go | 47,631 | 1,630 | 5,227 | 291 |
+| Sh | 2,896 | 299 | 717 | 40 |
 | Yaml | 169 | 11 | 9 | 30 |
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
@@ -30,9 +30,9 @@ x install yq
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/16 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 2/26 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install yq
 ## 发布
 
 - **最新版本**: `v4.55.1` (2026-12-13)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 59 个
 
 ## 流行度
 
-- **Star**: 16,516 · **Fork**: 1,020 · **开放 issue**: 1,642 · **贡献者**: 169
+- **Star**: 16,519 · **Fork**: 1,019 · **开放 issue**: 1,642 · **贡献者**: 171
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 631 · **开放 PR**: 89 · **已关闭 issue**: 1386 · **开放 issue**: 256 · **提交数**: 2417
+- **发布数**: 173 · **已合并 PR**: 647 · **开放 PR**: 91 · **已关闭 issue**: 1388 · **开放 issue**: 254 · **提交数**: 2433
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 30 | 12 | 0 | 3 | 33 |
-| last60d | 2026-10-24 | 3 | 50 | 29 | 4 | 14 | 59 |
-| 90d | 2026-09-24 | 4 | 75 | 49 | 5 | 22 | 91 |
-| last180d | 2026-06-26 | 6 | 124 | 73 | 18 | 30 | 147 |
-| 360d | 2025-12-28 | 12 | 221 | 88 | 56 | 52 | 289 |
-| last720d | 2025-01-02 | 24 | 301 | 89 | 138 | 112 | 561 |
+| 30d | 2026-11-24 | 1 | 44 | 18 | 0 | 3 | 49 |
+| last60d | 2026-10-25 | 3 | 65 | 33 | 5 | 13 | 75 |
+| 90d | 2026-09-25 | 4 | 91 | 51 | 6 | 21 | 107 |
+| last180d | 2026-06-27 | 6 | 139 | 75 | 19 | 29 | 163 |
+| 360d | 2025-12-29 | 12 | 237 | 90 | 58 | 50 | 305 |
+| last720d | 2025-01-03 | 24 | 317 | 91 | 140 | 110 | 577 |
 
 ## Release 资产
 
@@ -129,6 +129,22 @@ x install yq
 | [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
 | [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/yq) 上共有 **180** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**87** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.54.1` | ⚠️ outdated |
+| Debian 14 | `4.54.1` | ⚠️ outdated |
+| Arch | `4.54.1` | ⚠️ outdated |
+| Homebrew | `4.55.1` | ✅ latest |
+| Fedora rawhide | `4.53.3` | ⚠️ outdated |
+| Nix unstable | `4.54.1` | ⚠️ outdated |
+| Void | `4.54.1` | ⚠️ outdated |
+| Alpine edge | `4.55.1` | ✅ latest |
+| openSUSE Tumbleweed | `4.53.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -138,4 +154,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:43:41Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:59:27Z._

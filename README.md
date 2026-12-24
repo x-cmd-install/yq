@@ -14,12 +14,12 @@ x install yq
 
 ## Code insight
 
-Total: **47,859** lines of code across **357** files in the top 5 languages.
+Total: **50,898** lines of code across **364** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 44,612 | 1,508 | 5,083 | 284 |
-| Sh | 2,876 | 299 | 713 | 40 |
+| Go | 47,631 | 1,630 | 5,227 | 291 |
+| Sh | 2,896 | 299 | 717 | 40 |
 | Yaml | 169 | 11 | 9 | 30 |
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
@@ -30,9 +30,9 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/16 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 2/26 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.55.1` (2026-12-13)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 16,516 · **Forks**: 1,020 · **Open issues**: 1,642 · **Contributors**: 169
+- **Stars**: 16,519 · **Forks**: 1,019 · **Open issues**: 1,642 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 631 · **Open PRs**: 89 · **Closed issues**: 1386 · **Open issues**: 256 · **Commits**: 2417
+- **Releases**: 173 · **Merged PRs**: 647 · **Open PRs**: 91 · **Closed issues**: 1388 · **Open issues**: 254 · **Commits**: 2433
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 30 | 12 | 0 | 3 | 33 |
-| last60d | 2026-10-24 | 3 | 50 | 29 | 4 | 14 | 59 |
-| 90d | 2026-09-24 | 4 | 75 | 49 | 5 | 22 | 91 |
-| last180d | 2026-06-26 | 6 | 124 | 73 | 18 | 30 | 147 |
-| 360d | 2025-12-28 | 12 | 221 | 88 | 56 | 52 | 289 |
-| last720d | 2025-01-02 | 24 | 301 | 89 | 138 | 112 | 561 |
+| 30d | 2026-11-24 | 1 | 44 | 18 | 0 | 3 | 49 |
+| last60d | 2026-10-25 | 3 | 65 | 33 | 5 | 13 | 75 |
+| 90d | 2026-09-25 | 4 | 91 | 51 | 6 | 21 | 107 |
+| last180d | 2026-06-27 | 6 | 139 | 75 | 19 | 29 | 163 |
+| 360d | 2025-12-29 | 12 | 237 | 90 | 58 | 50 | 305 |
+| last720d | 2025-01-03 | 24 | 317 | 91 | 140 | 110 | 577 |
 
 ## Release assets
 
@@ -129,6 +129,22 @@ Lowest-scoring checks:
 | [yq_windows_arm64.exe](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.exe) | 13.9 MiB | `native/win/arm64` |
 | [yq_windows_arm64.zip](https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **180** distros on [repology.org](https://repology.org/project/yq). **15** are ✅ on the latest upstream release, **87** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.54.1` | ⚠️ outdated |
+| Debian 14 | `4.54.1` | ⚠️ outdated |
+| Arch | `4.54.1` | ⚠️ outdated |
+| Homebrew | `4.55.1` | ✅ latest |
+| Fedora rawhide | `4.53.3` | ⚠️ outdated |
+| Nix unstable | `4.54.1` | ⚠️ outdated |
+| Void | `4.54.1` | ⚠️ outdated |
+| Alpine edge | `4.55.1` | ✅ latest |
+| openSUSE Tumbleweed | `4.53.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -138,4 +154,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:59:26Z._
