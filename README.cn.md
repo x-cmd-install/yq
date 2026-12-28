@@ -30,9 +30,9 @@ x install yq
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install yq
 
 ## 流行度
 
-- **Star**: 16,526 · **Fork**: 1,028 · **开放 issue**: 1,642 · **贡献者**: 171
+- **Star**: 16,525 · **Fork**: 1,033 · **开放 issue**: 1,642 · **贡献者**: 171
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 668 · **开放 PR**: 84 · **已关闭 issue**: 1388 · **开放 issue**: 254 · **提交数**: 2455
+- **发布数**: 173 · **已合并 PR**: 669 · **开放 PR**: 83 · **已关闭 issue**: 1388 · **开放 issue**: 254 · **提交数**: 2456
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 62 | 6 | 0 | 2 | 71 |
-| last60d | 2026-10-28 | 3 | 85 | 26 | 5 | 13 | 97 |
-| 90d | 2026-09-28 | 4 | 110 | 43 | 6 | 19 | 118 |
-| last180d | 2026-06-30 | 6 | 160 | 67 | 19 | 29 | 185 |
-| 360d | 2026-01-01 | 12 | 258 | 83 | 56 | 50 | 327 |
-| last720d | 2025-01-06 | 24 | 338 | 84 | 140 | 109 | 599 |
+| 30d | 2026-11-28 | 1 | 63 | 3 | 0 | 1 | 72 |
+| last60d | 2026-10-29 | 3 | 84 | 24 | 5 | 13 | 98 |
+| 90d | 2026-09-29 | 4 | 111 | 41 | 6 | 19 | 119 |
+| last180d | 2026-07-01 | 6 | 161 | 66 | 19 | 29 | 186 |
+| 360d | 2026-01-02 | 12 | 259 | 82 | 55 | 50 | 328 |
+| last720d | 2025-01-07 | 24 | 339 | 83 | 138 | 108 | 600 |
 
 ## Release 资产
 
@@ -138,4 +138,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:23:00Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:16:45Z._
