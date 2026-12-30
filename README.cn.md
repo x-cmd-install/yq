@@ -24,6 +24,16 @@ x install yq
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **8 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/mikefarah/yq>
@@ -33,27 +43,27 @@ x install yq
 ## 发布
 
 - **最新版本**: `v4.55.1` (2026-12-13)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 59 个
 
 ## 流行度
 
-- **Star**: 16,530 · **Fork**: 1,038 · **开放 issue**: 1,642 · **贡献者**: 171
+- **Star**: 16,527 · **Fork**: 1,031 · **开放 issue**: 1,643 · **贡献者**: 171
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 672 · **开放 PR**: 86 · **已关闭 issue**: 1469 · **开放 issue**: 173 · **提交数**: 2458
+- **发布数**: 173 · **已合并 PR**: 676 · **开放 PR**: 53 · **已关闭 issue**: 1469 · **开放 issue**: 174 · **提交数**: 2461
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 66 | 7 | 0 | 1 | 74 |
-| last60d | 2026-10-30 | 3 | 87 | 27 | 5 | 13 | 100 |
-| 90d | 2026-09-30 | 3 | 113 | 44 | 6 | 19 | 121 |
-| last180d | 2026-07-02 | 6 | 163 | 69 | 20 | 28 | 188 |
-| 360d | 2026-01-03 | 12 | 262 | 85 | 63 | 42 | 330 |
-| last720d | 2025-01-08 | 24 | 342 | 86 | 164 | 82 | 602 |
+| 30d | 2026-11-30 | 1 | 70 | 9 | 0 | 2 | 77 |
+| last60d | 2026-10-31 | 3 | 91 | 23 | 4 | 13 | 103 |
+| 90d | 2026-10-01 | 3 | 113 | 31 | 6 | 20 | 124 |
+| last180d | 2026-07-03 | 6 | 167 | 49 | 20 | 29 | 191 |
+| 360d | 2026-01-04 | 12 | 266 | 53 | 63 | 43 | 333 |
+| last720d | 2025-01-09 | 24 | 346 | 53 | 164 | 83 | 605 |
 
 ## Release 资产
 
@@ -128,4 +138,4 @@ yq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:50:59Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:09:15Z._

@@ -24,6 +24,16 @@ Total: **53,497** lines of code across **379** files in the top 5 languages.
 | Makefile | 90 | 9 | 25 | 1 |
 | Toml | 33 | 1 | 12 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+
 ## Source
 
 - **Upstream**: <https://github.com/mikefarah/yq>
@@ -33,27 +43,27 @@ Total: **53,497** lines of code across **379** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.55.1` (2026-12-13)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 16,530 · **Forks**: 1,038 · **Open issues**: 1,642 · **Contributors**: 171
+- **Stars**: 16,527 · **Forks**: 1,031 · **Open issues**: 1,643 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 672 · **Open PRs**: 86 · **Closed issues**: 1469 · **Open issues**: 173 · **Commits**: 2458
+- **Releases**: 173 · **Merged PRs**: 676 · **Open PRs**: 53 · **Closed issues**: 1469 · **Open issues**: 174 · **Commits**: 2461
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 66 | 7 | 0 | 1 | 74 |
-| last60d | 2026-10-30 | 3 | 87 | 27 | 5 | 13 | 100 |
-| 90d | 2026-09-30 | 3 | 113 | 44 | 6 | 19 | 121 |
-| last180d | 2026-07-02 | 6 | 163 | 69 | 20 | 28 | 188 |
-| 360d | 2026-01-03 | 12 | 262 | 85 | 63 | 42 | 330 |
-| last720d | 2025-01-08 | 24 | 342 | 86 | 164 | 82 | 602 |
+| 30d | 2026-11-30 | 1 | 70 | 9 | 0 | 2 | 77 |
+| last60d | 2026-10-31 | 3 | 91 | 23 | 4 | 13 | 103 |
+| 90d | 2026-10-01 | 3 | 113 | 31 | 6 | 20 | 124 |
+| last180d | 2026-07-03 | 6 | 167 | 49 | 20 | 29 | 191 |
+| 360d | 2026-01-04 | 12 | 266 | 53 | 63 | 43 | 333 |
+| last720d | 2025-01-09 | 24 | 346 | 53 | 164 | 83 | 605 |
 
 ## Release assets
 
@@ -128,4 +138,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:50:58Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:15Z._
