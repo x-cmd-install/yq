@@ -30,9 +30,9 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/23 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/22 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.55.1` (2026-12-13)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 59
 
 ## Popularity
 
-- **Stars**: 16,527 · **Forks**: 1,031 · **Open issues**: 1,643 · **Contributors**: 171
+- **Stars**: 16,520 · **Forks**: 1,029 · **Open issues**: 1,647 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 676 · **Open PRs**: 53 · **Closed issues**: 1469 · **Open issues**: 174 · **Commits**: 2461
+- **Releases**: 173 · **Merged PRs**: 677 · **Open PRs**: 54 · **Closed issues**: 1469 · **Open issues**: 178 · **Commits**: 2462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 70 | 9 | 0 | 2 | 77 |
-| last60d | 2026-10-31 | 3 | 91 | 23 | 4 | 13 | 103 |
-| 90d | 2026-10-01 | 3 | 113 | 31 | 6 | 20 | 124 |
-| last180d | 2026-07-03 | 6 | 167 | 49 | 20 | 29 | 191 |
-| 360d | 2026-01-04 | 12 | 266 | 53 | 63 | 43 | 333 |
-| last720d | 2025-01-09 | 24 | 346 | 53 | 164 | 83 | 605 |
+| 30d | 2026-12-01 | 1 | 71 | 10 | 0 | 6 | 78 |
+| last60d | 2026-11-01 | 3 | 91 | 24 | 4 | 17 | 104 |
+| 90d | 2026-10-02 | 3 | 114 | 32 | 6 | 24 | 125 |
+| last180d | 2026-07-04 | 6 | 168 | 49 | 20 | 33 | 192 |
+| 360d | 2026-01-05 | 12 | 267 | 54 | 63 | 47 | 334 |
+| last720d | 2025-01-10 | 24 | 347 | 54 | 163 | 87 | 606 |
 
 ## Release assets
 
@@ -138,4 +138,4 @@ Install metadata for yq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:15Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:10:13Z._
